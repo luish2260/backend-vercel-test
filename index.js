@@ -16,14 +16,13 @@ app.get('/', (req, res) => {
     </html>
   `;
   res.send(htmlResponse);
-  res.send('hola usuario!');
   //res.send('hola usuario!');
 });
 
-app.get('/:q', (req, res) => {
+/* app.get('/:q', (req, res) => {
   const q = req.params.q;
   res.send(`hola ${q}!`);
-});
+}); */
 
 app.listen(5000, () => {
   console.log('server listening at'); // eslint-disable-line no-console
