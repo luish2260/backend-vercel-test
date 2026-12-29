@@ -1,6 +1,7 @@
 const express = require('express');
 const morgan = require('morgan');
 const app = express();
+const port = process.env.PORT || 5000;
 
 app.use(morgan('dev'));
 
@@ -19,9 +20,8 @@ app.get('/', (req, res) => {
   //res.send('hola usuario!');
 });
 
-app.listen(5000, () => {
-  console.log('server listening at'); // eslint-disable-line no-console
-  console.log('http://localhost:5000'); // eslint-disable-line no-console
+app.listen(port, () => {
+  console.log(`server listening at http://localhost:${port}`); // eslint-disable-line no-console
 });
 
 /* app.get('/:q', (req, res) => {
