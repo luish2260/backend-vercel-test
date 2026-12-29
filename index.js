@@ -17,14 +17,15 @@ app.get('/', (req, res) => {
     </html>
   `;
   res.send(htmlResponse);
-  //res.send('hola usuario!');
 });
 
 app.listen(port, () => {
   console.log(`server listening at http://localhost:${port}`); // eslint-disable-line no-console
 });
 
-/* app.get('/:q', (req, res) => {
+/* 
+app.get('/:q', (req, res) => {
     const q = req.params.q;
     res.send(`hola ${q}!`);
-  }); */
+  }); 
+*/
